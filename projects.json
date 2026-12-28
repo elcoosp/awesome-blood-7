@@ -767,6 +767,12 @@
       "description": "A scripting language with a bytecode compiler, stack machine and diagnostics."
     },
     {
+      "name": "aorte",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/aorte",
+      "description": "CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner."
+    },
+    {
       "name": "Batatui",
       "category": "Libraries",
       "url": "https://github.com/orhun/batatui",
@@ -1057,10 +1063,28 @@
       "description": "A port of Python's Beautiful Soup that parses, searches, edits and prints HTML, even when it is broken."
     },
     {
+      "name": "cicatrix",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/cicatrix",
+      "description": "Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff."
+    },
+    {
       "name": "clot",
       "category": "Libraries",
       "url": "https://github.com/michidk/clot",
       "description": "Adds env-variable fallbacks, config files, validation rules, richer help and dynamic completions for six shells to std.cli."
+    },
+    {
+      "name": "clot",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/clot",
+      "description": "Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations."
+    },
+    {
+      "name": "coag",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/coag",
+      "description": "Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses."
     },
     {
       "name": "discord.blood",
@@ -1075,11 +1099,23 @@
       "description": "Live web apps in the style of Elm that run on the server and keep every open tab in sync, with no JavaScript to write. Experimental."
     },
     {
+      "name": "fibrine",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/fibrine",
+      "description": "CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language."
+    },
+    {
       "name": "gdblood",
       "category": "Libraries",
       "url": "https://github.com/Den1zzDev/gdblood",
       "image": "https://raw.githubusercontent.com/Den1zzDev/gdblood/HEAD/assets/gdblood.svg",
       "description": "Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8."
+    },
+    {
+      "name": "glotte",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/glotte",
+      "description": "CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing."
     },
     {
       "name": "graphql-blood",
@@ -1202,11 +1238,23 @@
       "description": "An experimental Temporal SDK: write workflows in Blood and connect directly over gRPC."
     },
     {
+      "name": "thrombin",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/thrombin",
+      "description": "Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI."
+    },
+    {
       "name": "totem",
       "category": "Libraries",
       "url": "https://github.com/neiii/blood-totem",
       "image": "https://raw.githubusercontent.com/neiii/blood-totem/HEAD/assets/icon.svg",
       "description": "An unofficial port of TOTEMui: 13 inputs and 31 readouts for native windows, including faders, encoders, meters and scopes, drawn with Blood's ui package."
+    },
+    {
+      "name": "trabecule",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/trabecule",
+      "description": "Approximate nearest-neighbour index in pure Blood: HNSW over BLAS distances, IVF/PQ, in-language graph invariants."
     },
     {
       "name": "uap-blood",
