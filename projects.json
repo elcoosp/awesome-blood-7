@@ -1146,6 +1146,12 @@
       "description": "An embedded graph database that keeps nodes and links on disk, with typed queries, shortest paths and a small part of Cypher. Early and experimental."
     },
     {
+      "name": "cicatrix",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/cicatrix",
+      "description": "Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff."
+    },
+    {
       "name": "clot",
       "category": "Libraries",
       "url": "https://github.com/michidk/clot",
