@@ -844,6 +844,12 @@
       "description": "A scripting language with a bytecode compiler, stack machine and diagnostics."
     },
     {
+      "name": "aorte",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/aorte",
+      "description": "CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner."
+    },
+    {
       "name": "Batatui",
       "category": "Libraries",
       "url": "https://github.com/orhun/batatui",
