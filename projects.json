@@ -1304,6 +1304,12 @@
       "description": "An unofficial port of TOTEMui: 13 inputs and 31 readouts for native windows, including faders, encoders, meters and scopes, drawn with Blood's ui package."
     },
     {
+      "name": "trabecule",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/trabecule",
+      "description": "Approximate nearest-neighbour index in pure Blood: HNSW over BLAS distances, IVF/PQ, in-language graph invariants."
+    },
+    {
       "name": "uap-blood",
       "category": "Libraries",
       "url": "https://github.com/Siemko/uap-blood",
