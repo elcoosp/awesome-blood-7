@@ -1297,6 +1297,12 @@
       "description": "An experimental Temporal SDK: write workflows in Blood and connect directly over gRPC."
     },
     {
+      "name": "thrombin",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/thrombin",
+      "description": "Typed errors and diagnostics for Blood: derive once, render to terminal, JSON, logs and CI."
+    },
+    {
       "name": "totem",
       "category": "Libraries",
       "url": "https://github.com/neiii/blood-totem",
