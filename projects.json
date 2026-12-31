@@ -1152,6 +1152,12 @@
       "description": "Adds env-variable fallbacks, config files, validation rules, richer help and dynamic completions for six shells to std.cli."
     },
     {
+      "name": "coag",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/coag",
+      "description": "Campaign engine for Blood property-testing and fuzzing: persistent corpus, parallel coverage-guided runs and replayable witnesses."
+    },
+    {
       "name": "discord.blood",
       "category": "Libraries",
       "url": "https://github.com/infinitytmbots/discord.blood",
